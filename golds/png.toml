@@ -9,7 +9,7 @@ input = "x"
 dpi = "144"
 width_px = "14"
 height_px = "12"
-sha256 = "4a4bdc73d1b08722595c3be616dc6d1f6813b1f7452b7ad47551eb7742adfca5"
+sha256 = "61977fea7fca7410613f9e08a88e051cf41e539a1bba74643c35bac72112797e"
 
 [[gold]]
 name = "frac-144"
@@ -18,7 +18,7 @@ input = "\\frac{1}{2}"
 dpi = "144"
 width_px = "9"
 height_px = "40"
-sha256 = "4ece3cb873702e60d8689340fee1171c8a10b7849a85f221a239fff9251a7a4d"
+sha256 = "a70b0d252b8d81678f28db270d7577084d2832a587841d59f4f135b6c082c4f6"
 
 [[gold]]
 name = "sqrt-x-144"
@@ -27,7 +27,7 @@ input = "\\sqrt{x}"
 dpi = "144"
 width_px = "33"
 height_px = "31"
-sha256 = "3a5d73053fe8299f95f2cff62aef34d2bc8cd47f251775a7882ac0160964b2ff"
+sha256 = "a5b76b236f4e5522e511b1e68e0b562c9135e8400fe3dd7e70ae56385fa265f5"
 
 [[gold]]
 name = "sup-x2-144"
@@ -36,7 +36,7 @@ input = "x^2"
 dpi = "144"
 width_px = "24"
 height_px = "21"
-sha256 = "836d9870a10bea848a06e71d58b848b72907caf40766fea4b9eb477de8abb809"
+sha256 = "877e23f5c95a0fac0b8759aa0a2a1bf638c85f7534daf6e9f7db4ac4d2f3836f"
 
 [[gold]]
 name = "sum-display-144"
@@ -46,7 +46,7 @@ input = "\\sum_{k=1}^{n}"
 dpi = "144"
 width_px = "32"
 height_px = "65"
-sha256 = "a827bd844d0452e22b08d1d3ac060cc17484263cee18dbe1d05b5217e9d3fc26"
+sha256 = "b3ecaf5e1fbf94cab29fe25d283c35a0f7af1c27923ef117ba7ec6c09da05c10"
 
 [[gold]]
 name = "sup-x2-72"
@@ -55,7 +55,7 @@ input = "x^2"
 dpi = "72"
 width_px = "12"
 height_px = "11"
-sha256 = "f99cf7d2e27f8d8fe29e07787d1b36983ef0da7b3c81132809e86d4e95e1bba8"
+sha256 = "0c3c1b0ef977770ae8c463a4f42391402a636bcc7a40bb17b62f45041a81c6e8"
 
 [[gold]]
 name = "sup-x2-300"
@@ -64,7 +64,7 @@ input = "x^2"
 dpi = "300"
 width_px = "49"
 height_px = "42"
-sha256 = "ec330c0139c162f1906f45ed34ef1be4a24126d44db822edc800ae564c260a6a"
+sha256 = "72e8860411d59e7759cc73d2aa75442140707e3eae12d71dd89f75db7af9dbab"
 
 [[gold]]
 name = "x-transparent"
@@ -74,7 +74,7 @@ dpi = "144"
 background = "transparent"
 width_px = "14"
 height_px = "12"
-sha256 = "4a4bdc73d1b08722595c3be616dc6d1f6813b1f7452b7ad47551eb7742adfca5"
+sha256 = "61977fea7fca7410613f9e08a88e051cf41e539a1bba74643c35bac72112797e"
 
 [[gold]]
 name = "x-white"
@@ -84,7 +84,7 @@ dpi = "144"
 background = "white"
 width_px = "14"
 height_px = "12"
-sha256 = "0fd25559d437940de8e89f17ae76ed9a621660a01a6b1d3a7a164ddccfaa143a"
+sha256 = "2ea596f85a2c564921b1f0dc52d08668b4f505b9b86a85a9a137dad93e59f5bf"
 
 [[gold]]
 name = "x-yellow-bg"
@@ -94,7 +94,7 @@ dpi = "144"
 background = "yellow"
 width_px = "14"
 height_px = "12"
-sha256 = "01af2d1b5f8e542c302319a2a0c68c75a4955a947854e70f132a568d60a94635"
+sha256 = "3d3bae0327f6bcd95088cdbf5cf338b61801996918bd90bebe3a1eeba94d0843"
 
 [[gold]]
 name = "textcolor-red-x"
@@ -103,7 +103,7 @@ input = "\\textcolor{red}{x}"
 dpi = "144"
 width_px = "14"
 height_px = "12"
-sha256 = "36b647105bfa8d2127a99396c58cc919e8d2397072612c0af84044812c3027a2"
+sha256 = "7691c1d6be55151bcac4e53cde647602263a7df311fde05d40fd3e44a570f66e"
 
 [[gold]]
 name = "colorbox-yellow-x"
@@ -112,7 +112,7 @@ input = "\\colorbox{yellow}{x}"
 dpi = "144"
 width_px = "22"
 height_px = "20"
-sha256 = "2ae9386eaec293e66c6857deb1ecb842ca7beb7e1a9423fd4b19f108a67dd531"
+sha256 = "614c1c250e14f8df85c10c3d8087d0fc2ac0ba85caef8b1ea2ffaa615f3f0053"
 
 [[gold]]
 name = "aa-x-144"

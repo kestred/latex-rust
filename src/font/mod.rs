@@ -4,7 +4,7 @@ mod math;
 
 use skrifa::outline::{DrawSettings, OutlinePen};
 use skrifa::prelude::*;
-use skrifa::raw::tables::gsub::SubstitutionSubtables;
+use skrifa::raw::tables::gsub::{AlternateSubst, SubstitutionSubtables};
 use skrifa::raw::TableProvider;
 use skrifa::MetadataProvider;
 
@@ -402,6 +402,10 @@ fn load_script_alternates(font: &FontRef<'static>) -> Vec<ScriptAlternateEntry> 
                 continue;
             };
             for table in tables.iter().flatten() {
+                // Format 2 stores 24-bit glyph IDs, which a math font never needs.
+                let AlternateSubst::Format1(table) = table else {
+                    continue;
+                };
                 let Ok(coverage) = table.coverage() else {
                     continue;
                 };
@@ -410,7 +414,7 @@ fn load_script_alternates(font: &FontRef<'static>) -> Vec<ScriptAlternateEntry> 
                     let Some(index) = coverage.get(glyph) else {
                         continue;
                     };
-                    let Ok(set) = sets.get(usize::from(index)) else {
+                    let Ok(set) = sets.get(index as usize) else {
                         continue;
                     };
                     let ids = set.alternate_glyph_ids();
@@ -421,7 +425,10 @@ fn load_script_alternates(font: &FontRef<'static>) -> Vec<ScriptAlternateEntry> 
                     if alternates.iter().all(Option::is_none) {
                         continue;
                     }
-                    insert_alternate(&mut entries, glyph.to_u16(), alternates);
+                    let Ok(glyph) = u16::try_from(glyph.to_u32()) else {
+                        continue;
+                    };
+                    insert_alternate(&mut entries, glyph, alternates);
                 }
             }
         }
